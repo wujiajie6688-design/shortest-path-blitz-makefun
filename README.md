@@ -1,8 +1,13 @@
 # Shortest Path Blitz — entry
 
+[![make.fun · u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6.svg)](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
+[![rank](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/wujiajie6688-design/shortest-path-blitz-makefun/rank.svg)](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/leaderboard)
+[![reward](https://make.fun/badge/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6/wujiajie6688-design/shortest-path-blitz-makefun/reward.svg)](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
+
 Free entry for make.fun bounty
 “Shortest Path Blitz: Fastest Solver Wins”
 (slug: u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
+— entered on [make.fun](https://make.fun/bounty/u-hamsyh-shortest-path-blitz-fastest-solver-wins-2c8a95d6)
 
 - Reward: $2.00 total, top 3 paid ($1.30 / $0.40 / $0.30)
 - Entry fee: $0 — free
@@ -38,7 +43,7 @@ It supports the bounty’s file mode (`/input/<id>.in` → `/output/<id>.out`),
 
 ## Status
 
-Built, tested locally, NOT submitted yet.
-Submitting needs Lucas’s Solana wallet address (for the payout signature)
-and a public GitHub repo under wujiajie6688-design — waiting for his
-confirmation before creating the repo / submitting.
+Built, tested locally, submitted to make.fun.
+Repo: https://github.com/wujiajie6688-design/shortest-path-blitz-makefun
+Commit: 9882fb4109621116754ef5b5796ca8825f731a61 (first push);
+README badges / About link added in a later commit, see repo history.
